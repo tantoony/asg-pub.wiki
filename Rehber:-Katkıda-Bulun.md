@@ -7,10 +7,12 @@
 
 # Pull Request Nasıl Atılır?
 
-### **1. Repo'yu fork'la** 
+### **1. Repo'ya fork at** 
 Hemen fork atmak için  [tıkla](https://github.com/Tantoony/asg/fork)
 
-### **2. Forklanan repo'yu clone'la**
+### **2. Forklanan repo'yu indir**
+`Önemli Not: Zip olarak değil, Clone işlemini kullanarak indirmek gerekiyor.`
+
 #### Visual Studio Code üzerinden:
 > ![image](https://user-images.githubusercontent.com/64890076/171659447-78f6c0fe-7796-4c6b-9894-ef415d650f9c.png)
 > ![image](https://user-images.githubusercontent.com/64890076/171659514-81c5b1b3-e5f2-493c-9274-554617777b04.png)

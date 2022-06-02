@@ -1,14 +1,14 @@
-###  Öncelikler:
+##  Öncelikler:
 * Bilgisayarınızda **Git** kurulmuş olması gerekiyor [Kurulum Linkleri](https://git-scm.com/downloads)
 * Tercihen **Github Desktop** kullanabilirsiniz [İndirme Sayfası](https://desktop.github.com/)  _(sadece windows için)_
 * Github'da oturum açmanız gerekiyor
 
 ***
 
-## 1. Repo'ya fork at
+### 1. Repo'ya fork at
 Hemen fork atmak için [buraya](https://github.com/Tantoony/asg/fork) tıkla
 
-## 2. Forklanan repo'yu indir
+### 2. Forklanan repo'yu indir
 `Önemli Not: Zip olarak değil, Clone işlemini kullanarak indirmek gerekiyor.`
 
 * #### Visual Studio Code üzerinden:
@@ -28,5 +28,6 @@ Hemen fork atmak için [buraya](https://github.com/Tantoony/asg/fork) tıkla
 ![image](https://user-images.githubusercontent.com/64890076/171658410-2829ad2d-69c8-4fd3-aaa9-35f851bb0092.png)
 
 
-## 3. Yapılan değişiklikleri forklanmış Git kaynağına yükle
-## 4. Asıl kaynağın [pull requests](https://github.com/Tantoony/asg-pub/pulls) kısmında yeni bir PR (pull request) oluştur
+### 3. Yapılan değişiklikleri forklanmış Git kaynağına yükle
+
+### 4. Asıl kaynağın [pull requests](https://github.com/Tantoony/asg-pub/pulls) kısmında yeni bir PR oluştur

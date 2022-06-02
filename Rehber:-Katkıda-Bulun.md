@@ -25,8 +25,7 @@ Hemen fork atmak için  [tıkla](https://github.com/Tantoony/asg/fork)
 > ![image](https://user-images.githubusercontent.com/64890076/171673148-dd5c8693-b3d0-486b-af3d-73abb85ed2f0.png)
 
 Github Desktop üzerinden
-
-GitCLI üzerinden 
+(Windowsu olan bi arkadaştan isticem)
 
 ![image](https://user-images.githubusercontent.com/64890076/171658410-2829ad2d-69c8-4fd3-aaa9-35f851bb0092.png)
 

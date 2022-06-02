@@ -31,3 +31,5 @@ Hemen fork atmak için [buraya](https://github.com/Tantoony/asg/fork) tıkla
 ### 3. Yapılan değişiklikleri forklanmış Git kaynağına yükle
 
 ### 4. Asıl kaynağın [pull requests](https://github.com/Tantoony/asg-pub/pulls) kısmında yeni bir PR oluştur
+![image](https://user-images.githubusercontent.com/64890076/171676639-bb3e7c09-4ee5-4a3f-bbbf-5d1c0d23e0ff.png)
+

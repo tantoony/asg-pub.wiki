@@ -1,0 +1,1 @@
+Veletler botçu olur sidik yarıştırır, **Tantoony**ler efsane olur kod üretir.
